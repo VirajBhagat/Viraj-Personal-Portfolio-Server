@@ -1,4 +1,4 @@
-Name and contact: Viraj Ankush Bhagat, Software Developer, based in Navi Mumbai, India. Email: virajbhagat03@gmail.com. LinkedIn: https://www.linkedin.com/in/virajbhagat03. GitHub: https://github.com/VirajBhagat. Portfolio: https://viraj-personal-portfolio-delta.vercel.app/
+Name and contact: Viraj Ankush Bhagat, Software Developer, based in Navi Mumbai, India. Email: virajbhagat2003@gmail.com. LinkedIn: https://www.linkedin.com/in/virajbhagat03. GitHub: https://github.com/VirajBhagat. Portfolio: https://viraj-personal-portfolio-delta.vercel.app/
 
 Professional summary: Full-stack software developer with 3.5+ years of experience building ERP, CRM and LMS applications with React.js, Node.js, PHP and SQL. Experienced in REST APIs, third-party integrations and query optimization. Built generative AI projects using RAG and Gemini.
 
