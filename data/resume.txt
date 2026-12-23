@@ -11,7 +11,7 @@ AI and tools: RAG, Gemini API, MongoDB Vector Search, Moodle, ETL, Git, GitHub, 
 Basic knowledge only (learned, not yet used in a work project): AWS, Docker.
 
 Current job: Software Developer at ACL Digital (client: Redion), Mumbai, January 2026 to present.
-- Technologies used in this job: React.js, Next.js, Node.js, Express.js and Python.
+- Technologies used in this job: React.js, Next.js, Node.js, Express.js, Python, HTML, CSS, JavaScript, Bootstrap, MySQL, Git and GitHub.
 - Develop and maintain enterprise CRM/CMS applications with React.js, Next.js, Node.js and Express.js, including Program Management, Client Management, Services and Benefits Logic modules.
 - Built ticket creation and management features with automated deduction logic and business rules.
 - Integrated applications with external vendor portals, including HSBC, for data exchange across providers.
