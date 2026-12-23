@@ -1,34 +1,48 @@
 import mongoose from "mongoose";
 import connectDB from "./config/db.js";
 import express from "express";
-import cors from "cors";
 import dotenv from "dotenv";
 
 // import openaiIngestRoute from "./routes/openai/ingest.js";
 // import openaiChatRoute from "./routes/openai/chat.js";
 
-import geminiIngestRoute from "./routes/gemini/ingest.js";
 import geminiChatRoute from "./routes/gemini/chat.js";
+import { chatCors, chatLimits, validateQuestion } from "./middlewares/chatSecurity.js";
 
 dotenv.config();
 
 const app = express();
-app.use(cors());
-app.use(express.json());
-
-// Connect MongoDB
-connectDB();
+app.disable("x-powered-by");
+app.use((req, res, next) => {
+  res.set("X-Content-Type-Options", "nosniff");
+  next();
+});
 
 // Open AI
 // app.use("/api/openai/ingest", openaiIngestRoute);
 // app.use("/api/openai/chat", openaiChatRoute);
 
 // Gemini AI
-app.use("/api/gemini/ingest", geminiIngestRoute);
-app.use("/api/gemini/chat", geminiChatRoute);
+app.use(
+  "/api/gemini/chat",
+  chatCors,
+  express.json({ limit: "10kb" }),
+  validateQuestion,
+  chatLimits,
+  geminiChatRoute
+);
 
-app.get("/", (req, res) => {
-  console.log("Server is live!");
+// Never send internal error details to visitors.
+app.use((err, req, res, next) => {
+  console.error(err);
+  const status = err.status >= 400 && err.status < 500 ? err.status : 500;
+  res.status(status).json({
+    error: status === 500 ? "Something went wrong." : "Invalid request.",
+  });
+});
+
+app.get("/", async (req, res) => {
+  await connectDB().catch((err) => console.error(err.message));
 
   const mongoStates = {
     0: "disconnected",
