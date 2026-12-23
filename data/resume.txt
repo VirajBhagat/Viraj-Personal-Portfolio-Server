@@ -3,18 +3,20 @@ Name and contact: Viraj Ankush Bhagat, Software Developer, based in Navi Mumbai,
 Professional summary: Full-stack software developer with 3.5+ years of experience building ERP, CRM and LMS applications with React.js, Node.js, PHP and SQL. Experienced in REST APIs, third-party integrations and query optimization. Built generative AI projects using RAG and Gemini.
 
 Technical skills.
-Languages: JavaScript, PHP, SQL, HTML, CSS.
-Frontend: React.js, Tailwind CSS, Bootstrap, jQuery.
+Languages: JavaScript, Python, PHP, SQL, HTML, CSS.
+Frontend: React.js, Next.js, Tailwind CSS, Bootstrap, jQuery.
 Backend: Node.js, Express.js, CodeIgniter, REST APIs, authentication, role-based access control.
 Databases: MySQL, PostgreSQL, MongoDB.
 AI and tools: RAG, Gemini API, MongoDB Vector Search, Moodle, ETL, Git, GitHub, Jenkins.
+Basic knowledge only (learned, not yet used in a work project): AWS, Docker.
 
 Current job: Software Developer at ACL Digital (client: Redion), Mumbai, January 2026 to present.
-- Develop and maintain enterprise CRM/CMS applications, including Program Management, Client Management, Services and Benefits Logic modules.
+- Technologies used in this job: React.js, Next.js, Node.js, Express.js and Python.
+- Develop and maintain enterprise CRM/CMS applications with React.js, Next.js, Node.js and Express.js, including Program Management, Client Management, Services and Benefits Logic modules.
 - Built ticket creation and management features with automated deduction logic and business rules.
 - Integrated applications with external vendor portals, including HSBC, for data exchange across providers.
 - Integrated Cyberior security services to support early identification of data issues, security reporting and location-based search for nearby cybercrime support centres.
-- Work with the Data Analytics team on daily ETL operations, validating records and auditing data for reporting.
+- Work with the Data Analytics team on daily ETL operations, using Python to audit data for reporting.
 
 Previous job: Product Developer at MEETCS Pvt. Ltd., Vashi, Navi Mumbai, April 2023 to October 2025.
 - Built and maintained A2A ERP modules with React.js, Node.js, Express.js, PHP CodeIgniter and MySQL, including Admission, Examination, Events, Letters and Admit Card.
